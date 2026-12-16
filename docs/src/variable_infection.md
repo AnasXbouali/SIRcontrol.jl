@@ -66,7 +66,7 @@ C_1(1)\ge 0,\quad C_2(1)\ge 0.
 Thus, this procedure allows to reduce Problem 𝒫_S (with piecewise constant β) to an equivalent optimal control problem with smooth dynamics (given above) that writes
 
 ```math
-\sup_{(u_1(\cdot),u_2(\cdot)) \in \mathcal{U}} S_2(1)
+\sup_{(u_1(\cdot),u_2(\cdot)) \in \mathscr{U}} S_2(1)
 ```
 
 with u₁(s), u₂(s) ∈ [0,ū] for a.e. s∈[0,1].
